@@ -42,5 +42,7 @@ public class ENERGY{
         source = new WindEnergy(102, "Wind Turbine", 6000);
         source.displayDetails();
         System.out.println("Efficiency: " + source.calculateEfficiency() + "%");
+        System.out.println("NAGSHETTY");
+        System.out.println("1WN25CS141");
     }
 }
